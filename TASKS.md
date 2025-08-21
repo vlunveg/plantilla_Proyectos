@@ -1,5 +1,8 @@
 # Tareas pendientes
 
-*Este archivo se genera automáticamente desde Issues con etiqueta `task` mediante GitHub Actions.*
+Generado automáticamente desde Issues con etiqueta `task`.
 
-- Crea Issues con label `task` y ejecuta el workflow **tasks-md**.
+*(No hay tareas abiertas con etiqueta `task`)*
+
+---
+*Edita o crea tareas como Issues; este archivo se actualiza solo.*
