@@ -1,0 +1,16 @@
+name-template: 'v$NEXT_PATCH_VERSION'
+tag-template: 'v$NEXT_PATCH_VERSION'
+categories:
+  - title: '🚀 Novedades'
+    labels: ['feature', 'feat']
+  - title: '🐛 Correcciones'
+    labels: ['fix', 'bug']
+  - title: '🧹 Mantenimiento'
+    labels: ['chore', 'refactor', 'deps', 'ci']
+  - title: '📝 Documentación'
+    labels: ['docs']
+change-template: '- $TITLE (#$NUMBER) by @$AUTHOR'
+no-changes-template: 'Cambios menores.'
+template: |
+  ## Cambios
+  $CHANGES

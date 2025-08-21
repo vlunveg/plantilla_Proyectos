@@ -1,0 +1,4 @@
+# Añade aquí tus dependencias, por ejemplo:
+# pandas
+# numpy
+# jupyter
